@@ -1,0 +1,169 @@
+/* VideoPage.css - 视频播放页面样式 */
+
+.video-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* 顶部导航栏 */
+.video-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
+}
+
+.video-header .back-button {
+  flex-shrink: 0;
+}
+
+.video-title {
+  flex: 1;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.video-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* 加载状态 */
+.video-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  background-color: #ffffff;
+}
+
+/* 错误容器 */
+.video-error-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding: 24px;
+  background-color: #ffffff;
+}
+
+/* 视频内容容器 */
+.video-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  overflow: hidden;
+}
+
+/* 响应式视频容器 */
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  height: 100%;
+  background-color: #000000;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* iframe样式 */
+.video-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* 响应式设计 - 平板 */
+@media (max-width: 768px) {
+  .video-header {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+  }
+
+  .video-title {
+    font-size: 16px;
+    flex-basis: 100%;
+    order: 2;
+    margin-top: 8px;
+  }
+
+  .video-header .back-button {
+    order: 1;
+  }
+
+  .video-actions {
+    order: 3;
+    margin-left: auto;
+  }
+
+  .video-content {
+    padding: 16px;
+  }
+
+  .video-container {
+    border-radius: 4px;
+  }
+}
+
+/* 响应式设计 - 手机 */
+@media (max-width: 480px) {
+  .video-header {
+    padding: 8px 12px;
+  }
+
+  .video-title {
+    font-size: 14px;
+  }
+
+  .video-actions {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .video-actions button {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+
+  .video-content {
+    padding: 8px;
+  }
+
+  .video-error-container {
+    padding: 16px;
+  }
+}
+
+/* 横屏模式优化 */
+@media (orientation: landscape) and (max-height: 600px) {
+  .video-header {
+    padding: 8px 16px;
+  }
+
+  .video-title {
+    font-size: 14px;
+  }
+
+  .video-content {
+    padding: 8px;
+  }
+}

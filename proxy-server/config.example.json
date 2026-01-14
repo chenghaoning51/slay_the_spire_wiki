@@ -1,0 +1,22 @@
+{
+  "port": 3001,
+  "nodeEnv": "production",
+  "corsOrigins": [
+    "https://your-domain.com",
+    "https://www.your-domain.com"
+  ],
+  "bilibiliApiBase": "https://api.bilibili.com",
+  "requestTimeout": 10000,
+  "maxRequestSize": "1mb",
+  "maxUrlLength": 2048,
+  "rateLimitWindowMs": 900000,
+  "rateLimitMaxRequests": 200,
+  "allowedDomains": [
+    "your-domain.com",
+    "www.your-domain.com"
+  ],
+  "logLevel": "info",
+  "healthCheckCacheMs": 30000,
+  "healthCheckTimeout": 5000,
+  "gracefulShutdownTimeout": 10000
+}

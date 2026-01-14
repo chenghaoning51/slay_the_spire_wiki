@@ -1,0 +1,191 @@
+.download-page {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 40px;
+}
+
+.download-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.download-title {
+  margin: 0 !important;
+  flex: 1;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.download-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* 游戏介绍卡片 */
+.game-intro-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.game-features {
+  padding-left: 24px;
+  margin: 16px 0;
+}
+
+.game-features li {
+  margin-bottom: 8px;
+  line-height: 1.8;
+}
+
+/* 购买链接卡片 */
+.purchase-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.purchase-card .ant-card-body {
+  padding: 32px;
+}
+
+.purchase-content {
+  text-align: center;
+}
+
+.steam-icon {
+  font-size: 64px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.purchase-card h3 {
+  color: white !important;
+  margin-top: 0;
+}
+
+.purchase-card .ant-typography {
+  color: white;
+}
+
+.purchase-notice {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.purchase-notice .ant-typography {
+  color: #ffd700 !important;
+  font-size: 16px;
+}
+
+.steam-button {
+  margin: 24px 0;
+  height: 48px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #1b2838;
+  border-color: #1b2838;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.steam-button:hover {
+  background-color: #2a475e;
+  border-color: #2a475e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.steam-url-text {
+  margin-top: 16px;
+  word-break: break-all;
+}
+
+.steam-url-text .ant-typography {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 12px;
+}
+
+/* 游戏截图卡片 */
+.screenshots-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.screenshot-placeholder {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.screenshot-placeholder:hover {
+  transform: scale(1.05);
+}
+
+.screenshot-note {
+  text-align: center;
+  margin-top: 16px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .download-content {
+    padding: 16px;
+  }
+
+  .download-header {
+    padding: 16px;
+  }
+
+  .purchase-card .ant-card-body {
+    padding: 24px 16px;
+  }
+
+  .steam-icon {
+    font-size: 48px;
+  }
+
+  .screenshots-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .download-title {
+    font-size: 20px !important;
+  }
+
+  .steam-button {
+    width: 100%;
+    height: 44px;
+    font-size: 14px;
+  }
+}

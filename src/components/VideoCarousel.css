@@ -1,0 +1,58 @@
+.video-carousel {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.video-carousel-slider {
+  width: 100%;
+}
+
+.video-carousel-page {
+  padding: 0 20px;
+}
+
+.video-carousel-grid {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.video-carousel-empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  color: #999;
+  font-size: 16px;
+}
+
+/* 自定义轮播指示器样式 */
+.video-carousel .slick-dots {
+  bottom: -30px;
+}
+
+.video-carousel .slick-dots li button {
+  background-color: #d9d9d9;
+}
+
+.video-carousel .slick-dots li.slick-active button {
+  background-color: #1890ff;
+}
+
+@media (max-width: 1200px) {
+  .video-carousel-grid {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .video-carousel-page {
+    padding: 0 10px;
+  }
+  
+  .video-carousel-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

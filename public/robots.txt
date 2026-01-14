@@ -1,0 +1,10 @@
+# robots.txt for 杀戮尖塔攻略
+
+User-agent: *
+Allow: /
+
+# Sitemap location (update with actual domain)
+Sitemap: https://sts-guide.com/sitemap.xml
+
+# Crawl-delay (optional, adjust as needed)
+Crawl-delay: 1

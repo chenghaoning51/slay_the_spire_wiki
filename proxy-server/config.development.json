@@ -1,0 +1,20 @@
+{
+  "port": 3001,
+  "nodeEnv": "development",
+  "corsOrigins": [
+    "http://localhost:5173",
+    "http://localhost:3000",
+    "http://127.0.0.1:5173"
+  ],
+  "bilibiliApiBase": "https://api.bilibili.com",
+  "requestTimeout": 5000,
+  "maxRequestSize": "1mb",
+  "maxUrlLength": 2048,
+  "rateLimitWindowMs": 900000,
+  "rateLimitMaxRequests": 1000,
+  "allowedDomains": null,
+  "logLevel": "debug",
+  "healthCheckCacheMs": 10000,
+  "healthCheckTimeout": 3000,
+  "gracefulShutdownTimeout": 5000
+}

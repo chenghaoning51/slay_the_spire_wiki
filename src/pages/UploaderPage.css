@@ -1,0 +1,128 @@
+/* UploaderPage.css - UP主页面样式 */
+
+.uploader-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  background-color: #f5f5f5;
+}
+
+/* 顶部导航栏 */
+.uploader-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background-color: #fff;
+  border-bottom: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  gap: 16px;
+}
+
+.uploader-header .back-button {
+  flex-shrink: 0;
+}
+
+.uploader-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+  flex: 1;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.uploader-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* 加载状态 */
+.uploader-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  background-color: #fff;
+}
+
+/* 错误容器 */
+.uploader-error-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding: 24px;
+  background-color: #fff;
+}
+
+/* UP主内容容器 */
+.uploader-content {
+  flex: 1;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+/* iframe样式 */
+.uploader-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* 响应式设计 - 平板 */
+@media (max-width: 768px) {
+  .uploader-header {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+  }
+
+  .uploader-title {
+    font-size: 16px;
+    flex-basis: 100%;
+    order: 2;
+    text-align: left;
+    margin-top: 8px;
+  }
+
+  .uploader-header .back-button {
+    order: 1;
+  }
+
+  .uploader-actions {
+    order: 3;
+    margin-left: auto;
+  }
+}
+
+/* 响应式设计 - 手机 */
+@media (max-width: 480px) {
+  .uploader-header {
+    padding: 8px 12px;
+  }
+
+  .uploader-title {
+    font-size: 14px;
+  }
+
+  .uploader-actions {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .uploader-actions button {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+
+  .uploader-error-container {
+    padding: 16px;
+  }
+}
